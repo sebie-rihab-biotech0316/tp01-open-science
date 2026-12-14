@@ -17,3 +17,7 @@ Nom : [Rihab]
 Licence
 
 MIT License
+
+Méthode
+
+Le taux de croissance bactérienne est étudié pendant la phase exponentielle.
